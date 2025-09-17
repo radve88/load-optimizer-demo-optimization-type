@@ -1,0 +1,14 @@
+{
+  "vehicle": {
+    "id": "truck_1",
+    "capacity_weight": 1000,
+    "capacity_volume": 50,
+    "sections": ["front", "rear"]
+  },
+  "loads": [
+    { "id": "L1", "weight": 200, "volume": 10, "value": 100, "allowed_sections": ["front", "rear"] },
+    { "id": "L2", "weight": 300, "volume": 15, "value": 80, "allowed_sections": ["rear"] },
+    { "id": "L3", "weight": 250, "volume": 12, "value": 120, "allowed_sections": ["front"] },
+    { "id": "L4", "weight": 400, "volume": 20, "value": 60, "allowed_sections": ["front", "rear"] }
+  ]
+}
